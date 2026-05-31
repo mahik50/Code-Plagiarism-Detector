@@ -6,6 +6,7 @@ from tqdm import tqdm
 
 from codetwin.Checker import Checker
 from codetwin.AST import AST, ASTGenerationException, ASTSearchException
+from codetwin.report import generate_similarity_report
 
 
 def driver(
@@ -93,6 +94,15 @@ def driver(
                 )
 
                 checker.check()
+
+                # Generate similarity report
+                generate_similarity_report(
+                    checker.path1,
+                    checker.path2,
+                    checker.overlapping_ranges,
+                    output_file=f"similarity_report_{i}_{j}.txt"
+                )
+
                 checkers.append(checker)
                 pbar.update(1)
 

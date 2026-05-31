@@ -3,7 +3,6 @@ import json
 from tree_sitter import Parser, Language
 from tree_sitter_python import language as get_python_language
 from typing import List
-
 import codetwin
 from codetwin.AST import AST
 from codetwin.args import arg_parser

@@ -1,0 +1,59 @@
+======================================================================
+CODE SIMILARITY REPORT
+======================================================================
+
+======================================================================
+SIMILAR REGION #1
+======================================================================
+
+FILE A: C:\Users\kesha\Desktop\Similarity Checker\test_file1.py
+Lines: 13 - 15
+
+  13 |     for num in numbers:
+  14 |         if num > max_val:
+  15 |             max_val = num
+
+----------------------------------------------------------------------
+
+FILE B: C:\Users\kesha\Desktop\Similarity Checker\test_file2.py
+Lines: 13 - 15
+
+  13 |     for num in numbers:
+  14 |         if num > max_val:
+  15 |             max_val = num
+
+
+======================================================================
+SIMILAR REGION #2
+======================================================================
+
+FILE A: C:\Users\kesha\Desktop\Similarity Checker\test_file1.py
+Lines: 12 - 12
+
+  12 |     max_val = numbers[0]
+
+----------------------------------------------------------------------
+
+FILE B: C:\Users\kesha\Desktop\Similarity Checker\test_file2.py
+Lines: 12 - 12
+
+  12 |     max_val = numbers[0]
+
+
+======================================================================
+SIMILAR REGION #3
+======================================================================
+
+FILE A: C:\Users\kesha\Desktop\Similarity Checker\test_file1.py
+Lines: 9 - 9
+
+   9 |     """Find the maximum value in a list"""
+
+----------------------------------------------------------------------
+
+FILE B: C:\Users\kesha\Desktop\Similarity Checker\test_file2.py
+Lines: 9 - 9
+
+   9 |     """Find the largest number in a list"""
+
+
